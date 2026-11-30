@@ -46,19 +46,14 @@ return {
 			},
 		},
 	},
-	"nvim-neotest/neotest",
-	opts = {
-		adapters = {
-			["neotest-python"] = {
-				runner = "pytest",
-
-				python = function()
-					local venv = vim.env.VIRTUAL_ENV
-					if venv then
-						return venv .. "\\Scripts\\python.exe"
-					end
-					return "python"
-				end,
+	{
+		"nvim-neotest/neotest",
+		optional = true,
+		opts = {
+			adapters = {
+				["neotest-python"] = {
+					runner = "pytest",
+				},
 			},
 		},
 	},
