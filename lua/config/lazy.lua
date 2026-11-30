@@ -38,8 +38,7 @@ require("lazy").setup({
 	},
 	install = { colorscheme = { "tokyonight", "habamax" } },
 	checker = {
-		enabled = true, -- check for plugin updates periodically
-		notify = false, -- notify on update
+		enabled = false, -- check for plugin updates periodically
 	}, -- automatically check for plugin updates
 	performance = {
 		rtp = {
